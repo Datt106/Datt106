@@ -1,60 +1,53 @@
-# 🌠 Nguyễn Tiến Đạt | Grand Data Alchemist (DE Specialist)
+# Hi, tôi là Nguyễn Tiến Đạt 👋
 
-*"Dữ liệu là dòng chảy của ký ức thế giới. Tôi ở đây để thanh tẩy, tinh luyện và dẫn lối chúng về đúng nơi trú ngụ."*
+**Data Engineer** | Apache Spark · Airflow · Kafka · Databricks · SQL
 
----
+Sinh viên Khoa học Dữ liệu, khóa K68 — Đại học Bách khoa Hà Nội (HUST) · MSSV 20235674
 
-## 🎭 Hồ Sơ Nhân Vật (Character Profile)
-
-* **Độ hiếm:** ⭐⭐⭐⭐⭐
-* **Vision:** 🌊 **Hydro** (Đại diện cho dòng chảy dữ liệu mượt mà)
-* **Vũ khí:** **Catalyst - The Infinite Pipeline**
-* **Vai trò chính:** **Main DPS (Data Processing Specialist)**
-* **Vùng đất:** HUST Akademiya (Hanoi University of Science and Technology)
+> *"Dữ liệu là dòng chảy của ký ức thế giới. Tôi ở đây để thanh tẩy, tinh luyện và dẫn lối chúng về đúng nơi trú ngụ."*
 
 ---
 
-## ⚔️ Thiên Phú Chiến Đấu (DE Elemental Talents)
+## 🚀 Dự án tiêu biểu
 
-### 🌀 Chiêu Nộ: Eternal Stream of Teyvat (Core DE Infrastructure)
-*Đây là kỹ năng tối thượng, giúp định hình toàn bộ hệ sinh thái dữ liệu.*
+| Dự án | Mô tả | Stack |
+| :--- | :--- | :--- |
+| [NYC Taxi Data Pipeline 2024](https://github.com/Datt106/NYC-Taxi-Data-Pipeline) | Pipeline Big Data trên **41.17 triệu** chuyến xe Yellow Taxi, mô hình Medallion Bronze → Silver → Gold với 4 data mart | PySpark, Parquet |
+| [Data Warehouse cho E-commerce](https://github.com/Datt106/Data-Warehouse-cho-E-commerce) | Kho dữ liệu end-to-end trên Databricks + Delta Lake, dashboard Power BI, hệ thống cảnh báo doanh thu | Databricks, Spark, Power BI |
+| [Kimball DW — Ad Pageview Analytics](https://github.com/Datt106/DashBoard) | Kho star schema theo Kimball từ log pageview Mobile/PC, 1 fact + 5 dimension, tích hợp GeoIP | Spark, HDFS, GeoIP |
+| [Sales & Revenue Analysis](https://github.com/Datt106/Sales-Revenue-Analysis) | Kho phân tích doanh thu SQL Server, ETL 3 bước bằng SSIS, Star Schema | SSIS, SQL Server, Power BI |
+| [DE Genesis](https://github.com/Datt106/DE-Genesis) | Môi trường Docker thực hành roadmap Data Engineering 6 tuần | Docker, Airflow, Kafka, NiFi |
+| [Ordering System](https://github.com/Datt106/Ordering_System) | Ứng dụng quản lý đơn hàng desktop, unit test JUnit 5 + TestFX | Java 21, JavaFX, SQLite |
 
-* **Kafka Connector (E):** Thiết lập kết giới thu thập dữ liệu thời gian thực, đảm bảo không một "byte" nào bị bỏ sót.
-* **Apache Airflow (Q):** Điều phối các luồng vận mệnh (DAGs), tự động hóa mọi quy trình phức tạp nhất một cách chính xác theo chu kỳ.
-* **SQL Server CDC:** Khả năng "Nhìn thấu quá khứ", bắt trọn mọi sự thay đổi dữ liệu ngay khi chúng vừa phát sinh.
+## 🛠️ Stack
 
-### 🗡️ Kỹ Năng Nguyên Tố: Spark of Wisdom (Processing & Storage)
-* **PySpark & Databricks:** Giải phóng năng lượng Big Data, thanh tẩy và biến đổi các khối dữ liệu thô thành tài nguyên quý giá.
-* **ClickHouse (Schema Evolution):** Quản trị kho lưu trữ khổng lồ với tốc độ truy vấn nhanh như chớp, linh hoạt thay đổi hình thái (schema) theo yêu cầu của chiến trường.
-* **SSIS (Legacy Rituals):** Thành thạo các nghi thức ETL truyền thống để tối ưu hóa doanh thu và phân tích bán hàng.
+- **Data platform:** Apache Spark · Databricks · Apache Airflow · Apache Kafka · Apache NiFi · Delta Lake · HDFS
+- **Cơ sở dữ liệu:** PostgreSQL · MySQL · SQL Server · ClickHouse · Hive
+- **Ngôn ngữ:** Python · SQL · Java · C# · T-SQL · PLpgSQL · Bash
+- **BI & vận hành:** Power BI · Metabase · Prometheus · Grafana · Docker
 
----
+## 🧭 Mô hình dữ liệu
 
-## 🌌 Mệnh Thiên Tứ (Key DE Projects / Constellations)
+Medallion Architecture · Kimball Star Schema · Dimensional Modeling · Data Lineage & Metadata · Partitioning & Performance Tuning · Data Quality
 
-* **Cung Mệnh 1: E-commerce Data Sanctum (Databricks)**
-    Xây dựng thánh đường dữ liệu cho thương mại điện tử, tối ưu hóa toàn bộ luồng vận hành trên nền tảng Cloud.
-* **Cung Mệnh 2: Sales-Revenue-Analysis (SSIS)**
-    Triển khai hệ thống phân tích doanh thu, giúp nhìn thấu các chỉ số quan trọng thông qua lăng kính SQL Server Integration Services.
-* **Cung Mệnh 3: Data-Warehouse-cho-E-commerce (Kafka, Airflow, S3, Athena & PowerBI)**
-    Thiết lập hệ thống xử lý thời gian thực, đảm bảo sự đồng bộ tuyệt đối giữa nguồn và đích.
+## 🎓 Học vấn & Chứng chỉ
 
----
+- **Đại học Bách khoa Hà Nội (HUST)** — Khoa học Máy tính, chuyên ngành Khoa học Dữ liệu · Khóa K68
+- **Introduction to Data Engineering** — IBM (09/2025) · `GDIWSX47S380`
+- **Python for Data Science, AI & Development** — IBM (11/2025) · `M3X9DMDXVT4O`
 
-## 📊 Chỉ Số Thuộc Tính (Technical Stats)
+## 📬 Liên hệ
 
-| Thuộc tính | Cấp độ (Kỹ năng) |
-| :--- | :--- |
-| **Sức mạnh (Languages)** | Python , C#, Java, C++, SQL (Master) |
-| **Phòng thủ (Security)** | Network Security, Encryption, Access Control |
-| **Khéo léo (Design)** | UI/UX Figma, User Flow Architect |
-| **Ngoại ngữ (Lore)** | Technical Japanese (JLPT IT-Focused) |
+[![Portfolio](https://img.shields.io/badge/Portfolio-datt106.github.io%2Fdat--portfolio-38bdf8?style=flat-square&logo=github)](https://datt106.github.io/dat-portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nguyễn%20Tiến%20Đạt-0a66c2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/7-nguy%E1%BB%85n-ti%E1%BA%BFn-%C4%91%E1%BA%A1t-a56688385/)
 
----
-
-## ✉️ Liên Hệ Nhà Lữ Hành (Contact)
-
-* **Hành cung:** Hà Nội, Việt Nam
-* **Mã số định danh:** HUST - 20235674
-
-*"Cuộc hành trình vạn dặm bắt đầu từ một dòng code sạch."*
+<p align="center">
+  <img src="https://img.shields.io/badge/Spark-E25A1C?style=flat-square&logo=apache-spark&logoColor=white" alt="Spark"/>
+  <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apache-airflow&logoColor=white" alt="Airflow"/>
+  <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apache-kafka&logoColor=white" alt="Kafka"/>
+  <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks"/>
+  <img src="https://img.shields.io/badge/Delta_Lake-00A6E0?style=flat-square" alt="Delta Lake"/>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=power-bi&logoColor=white" alt="Power BI"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+</p>
